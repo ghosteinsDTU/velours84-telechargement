@@ -12,7 +12,7 @@ autonome**.
 
 ## 1. Télécharger
 
-**[Télécharger Velours84-macOS.zip](https://github.com/ghosteinsDTU/velours84-telechargement/releases/latest/download/Velours84-macOS.zip)**
+**[Télécharger Velours84-macOS.zip](https://github.com/ghosteinsDTU/velours84-telechargement/raw/main/Velours84-macOS.zip)**
 
 Version 0.2 · 12 Mo · Mac Apple Silicon (M1 et suivants) ou Intel · macOS 11 (Big Sur)
 ou plus récent.
